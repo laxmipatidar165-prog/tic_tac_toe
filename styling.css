@@ -1,0 +1,29 @@
+h1 {
+    color: blueviolet;
+    background-color: palegoldenrod;
+    font-size :x-large;
+}
+button { 
+    color: red;
+    background-color:blanchedalmond;
+}
+body { 
+    background-color: grey;
+}
+.c1 {
+    color:brown ;
+
+}
+.box {
+    height: 100px;
+    width: 100px;
+    border: 1px black;
+    background-color: cornflowerblue;
+    
+}
+.content{
+    color : yellow;
+}
+.newClass {
+    background-color: green;
+}
